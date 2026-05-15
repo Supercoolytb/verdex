@@ -21,8 +21,10 @@ export default function GiveawayPage() {
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ action: "getAll" })
       });
+
       const data = await res.json();
       const g = data.giveaways[id];
+
       setGw(g || null);
       setWinner(g?.winner || null);
 
@@ -86,6 +88,21 @@ export default function GiveawayPage() {
     <div style={page}>
       <h1>🎁 {gw?.name || id?.toUpperCase()}</h1>
 
+      {/* 🔥 AFFICHAGE DE L'IMAGE DU GIVEAWAY */}
+      {gw?.image && (
+        <img
+          src={gw.image}
+          alt="Giveaway image"
+          style={{
+            width: "100%",
+            maxWidth: "400px",
+            borderRadius: "10px",
+            marginTop: "20px",
+            marginBottom: "20px"
+          }}
+        />
+      )}
+
       {gw?.endTime && (
         <h2 style={{ color: "#00ff88" }}>
           ⏳ Time left: {formatTime(timeLeft)}
@@ -125,10 +142,3 @@ const btn = {
   cursor: "pointer",
   marginTop: "20px"
 };
-{giveaway.image && (
-  <img
-    src={giveaway.image}
-    alt="Image du giveaway"
-    style={{ width: "100%", borderRadius: "10px", marginTop: "10px" }}
-  />
-)}
