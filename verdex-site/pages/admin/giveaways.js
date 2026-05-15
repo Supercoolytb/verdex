@@ -206,6 +206,15 @@ export default function AdminGiveaways() {
             onChange={e => setNewDuration(e.target.value)}
             style={input}
           />
+          <label htmlFor="image">Image du giveaway (URL) :</label>
+          <input
+            type="text"
+            id="image"
+            name="image"
+            placeholder="https://exemple.com/image.png"
+            value={image}
+           onChange={(e) => setImage(e.target.value)}
+          />
 
           <button style={primaryButton} onClick={createGiveaway}>
             ➕ Create

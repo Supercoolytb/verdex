@@ -160,3 +160,9 @@ export default function handler(req, res) {
 
   res.status(400).json({ error: "Invalid action" });
 }
+const newGiveaway = {
+  title: req.body.title,
+  description: req.body.description,
+  image: req.body.image, // 👈 ajoute cette ligne
+  createdAt: new Date(),
+};

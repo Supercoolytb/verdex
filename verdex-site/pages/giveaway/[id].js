@@ -125,3 +125,10 @@ const btn = {
   cursor: "pointer",
   marginTop: "20px"
 };
+{giveaway.image && (
+  <img
+    src={giveaway.image}
+    alt="Image du giveaway"
+    style={{ width: "100%", borderRadius: "10px", marginTop: "10px" }}
+  />
+)}
