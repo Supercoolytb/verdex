@@ -207,7 +207,7 @@ export default function AdminGiveaways() {
             onChange={e => setNewDuration(e.target.value)}
             style={input}
           />
-          <label htmlFor="image">Image du giveaway (URL) :</label>
+          <label htmlFor="image">Giveaway picture (URL) :</label>
           <input
             type="text"
             id="image"
