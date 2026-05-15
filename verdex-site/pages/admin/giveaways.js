@@ -17,6 +17,7 @@ export default function AdminGiveaways() {
   const [chanceValue, setChanceValue] = useState("");
 
   const [history, setHistory] = useState([]);
+  const [image, setImage] = useState("");
 
   // Charger giveaways + historique
   const refresh = async () => {
